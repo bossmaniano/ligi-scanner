@@ -1,0 +1,15 @@
+{
+  "id": "001-debug-crop",
+  "quality": "debug-ui-crop",
+  "source": "debug-ui",
+  "score": [0, 1],
+  "stats": {
+    "possession": [55, 45],
+    "shots": [0, 1],
+    "shotsOnTarget": [0, 1],
+    "passes": [18, 7],
+    "interceptions": [1, 2],
+    "saves": [0, 0]
+  },
+  "notes": "Cropped from a screenshot of the app's own 'Stage 1' debug panel (already resampled). Good for smoke tests only. Replace with raw captures."
+}

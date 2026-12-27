@@ -1,0 +1,36 @@
+{
+  "id": "wa-2",
+  "quality": "raw-capture",
+  "source": "phone",
+  "score": [
+    0,
+    1
+  ],
+  "stats": {
+    "possession": [
+      53,
+      47
+    ],
+    "shots": [
+      0,
+      1
+    ],
+    "shotsOnTarget": [
+      0,
+      1
+    ],
+    "passes": [
+      5,
+      3
+    ],
+    "interceptions": [
+      1,
+      2
+    ],
+    "saves": [
+      0,
+      0
+    ]
+  },
+  "notes": "Report image 2 (WhatsApp 14.53.10). Label reads 'Shots' not 'Total Shots'; olive-tinted yellow."
+}

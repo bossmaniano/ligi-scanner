@@ -1,0 +1,36 @@
+{
+  "id": "wa-1",
+  "quality": "raw-capture",
+  "source": "phone",
+  "score": [
+    4,
+    0
+  ],
+  "stats": {
+    "possession": [
+      46,
+      54
+    ],
+    "shots": [
+      17,
+      5
+    ],
+    "shotsOnTarget": [
+      14,
+      3
+    ],
+    "passes": [
+      154,
+      212
+    ],
+    "interceptions": [
+      50,
+      53
+    ],
+    "saves": [
+      4,
+      8
+    ]
+  },
+  "notes": "Report image 1 (WhatsApp 13.28.54). Old scanner read passes 212|84: row misassignment, not blur."
+}

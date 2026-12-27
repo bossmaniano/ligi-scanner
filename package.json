@@ -1,0 +1,28 @@
+{
+  "name": "ligi-fulltime-scanner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Ligi eFootball Full Time scanner (Slice 1)",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "typecheck:ui": "tsc --noEmit -p ui/tsconfig.json",
+    "scan": "tsx eval/scan.ts",
+    "ui:dev": "tsx scripts/dev.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.3",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "pngjs": "^7.0.0",
+    "sharp": "^0.35.6"
+  }
+}

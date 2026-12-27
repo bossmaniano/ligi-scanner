@@ -1,0 +1,36 @@
+{
+  "id": "wa-4",
+  "quality": "raw-capture",
+  "source": "phone",
+  "score": [
+    4,
+    2
+  ],
+  "stats": {
+    "possession": [
+      44,
+      56
+    ],
+    "shots": [
+      4,
+      7
+    ],
+    "shotsOnTarget": [
+      4,
+      5
+    ],
+    "passes": [
+      104,
+      171
+    ],
+    "interceptions": [
+      33,
+      40
+    ],
+    "saves": [
+      3,
+      0
+    ]
+  },
+  "notes": "Report image 4 (WhatsApp 18.28.40)."
+}

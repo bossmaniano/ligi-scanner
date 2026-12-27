@@ -1,0 +1,36 @@
+{
+  "id": "wa-3",
+  "quality": "raw-capture",
+  "source": "phone",
+  "score": [
+    2,
+    2
+  ],
+  "stats": {
+    "possession": [
+      48,
+      52
+    ],
+    "shots": [
+      7,
+      3
+    ],
+    "shotsOnTarget": [
+      4,
+      2
+    ],
+    "passes": [
+      79,
+      76
+    ],
+    "interceptions": [
+      19,
+      20
+    ],
+    "saves": [
+      0,
+      3
+    ]
+  },
+  "notes": "Report image 3 (WhatsApp 18.28.38). Android notification toast covers the score header; 1280x576."
+}
